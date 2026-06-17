@@ -1,0 +1,501 @@
+product_id,product_name,category,subcategory,brand,sku,unit_cost,unit_price,product_rating,last_updated
+1,Essence Mascara Lash Princess Plus,Beauty,beauty,Essence,SKU-00001,5.96,9.99,2.56,2025-04-30
+2,Eyeshadow Palette with Mirror XL,Beauty,beauty,Glamour Beauty,SKU-00002,14.71,19.99,2.86,2025-04-30
+3,Powder Canister Pro,Beauty,beauty,Velvet Touch,SKU-00003,8.81,14.99,4.64,2025-04-30
+4,Red Lipstick Plus,Beauty,beauty,Chic Cosmetics,SKU-00004,8.37,12.99,4.36,2025-04-30
+5,Red Nail Polish Plus,Beauty,beauty,Nail Couture,SKU-00005,6.6,8.99,4.32,2025-04-30
+6,Calvin Klein CK One Plus,Beauty,fragrances,Calvin Klein,SKU-00006,33.24,49.99,4.37,2025-04-30
+7,Chanel Coco Noir Eau De Pro,Beauty,fragrances,Chanel,SKU-00007,86.54,129.99,4.26,2025-04-30
+8,Dior J'adore Plus,Beauty,fragrances,Dior,SKU-00008,64.51,89.99,3.8,2025-04-30
+9,Dolce Shine Eau de Premium,Beauty,fragrances,Dolce & Gabbana,SKU-00009,38.6,69.99,3.96,2025-04-30
+10,Gucci Bloom Eau de XL,Beauty,fragrances,Gucci,SKU-00010,59.5,79.99,2.74,2025-04-30
+11,Annibale Colombo Bed Pro,Home & Living,furniture,Annibale Colombo,SKU-00011,1404.3,1899.99,4.77,2025-04-30
+12,Annibale Colombo Sofa Plus,Home & Living,furniture,Annibale Colombo,SKU-00012,1662.15,2499.99,3.92,2025-04-30
+13,Bedside Table African Cherry Plus,Home & Living,furniture,Furniture Co.,SKU-00013,205.08,299.99,2.87,2025-04-30
+14,Knoll Saarinen Executive Conference Chair Standard,Home & Living,furniture,Knoll,SKU-00014,342.12,499.99,4.88,2025-04-30
+15,Wooden Bathroom Sink With Mirror Standard,Home & Living,furniture,Bath Trends,SKU-00015,541.38,799.99,3.59,2025-04-30
+16,Apple XL,Groceries,groceries,PepsiCo,SKU-00016,1.28,1.99,4.19,2025-04-30
+17,Beef Steak Pro,Groceries,groceries,Nestle,SKU-00017,7.82,12.99,4.47,2025-04-30
+18,Cat Food Pro,Groceries,groceries,PepsiCo,SKU-00018,5.57,8.99,3.13,2025-04-30
+19,Chicken Meat Standard,Groceries,groceries,General Mills,SKU-00019,6.48,9.99,3.19,2025-04-30
+20,Cooking Oil Standard,Groceries,groceries,Kellogg,SKU-00020,3.24,4.99,4.8,2025-04-30
+21,Cucumber Premium,Groceries,groceries,General Mills,SKU-00021,0.97,1.49,4.07,2025-04-30
+22,Dog Food XL,Groceries,groceries,Kellogg,SKU-00022,6.2,10.99,4.55,2025-04-30
+23,Eggs Pro,Groceries,groceries,Nestle,SKU-00023,1.82,2.99,2.53,2025-04-30
+24,Fish Steak Pro,Groceries,groceries,Unilever,SKU-00024,9.7,14.99,3.78,2025-04-30
+25,Green Bell Pepper XL,Groceries,groceries,Kellogg,SKU-00025,0.83,1.29,3.25,2025-04-30
+26,Green Chili Pepper Standard,Groceries,groceries,General Mills,SKU-00026,0.71,0.99,3.66,2025-04-30
+27,Honey Jar XL,Groceries,groceries,Unilever,SKU-00027,5.0,6.99,3.97,2025-04-30
+28,Ice Cream Standard,Groceries,groceries,PepsiCo,SKU-00028,3.92,5.49,3.39,2025-04-30
+29,Juice Plus,Groceries,groceries,Unilever,SKU-00029,2.83,3.99,3.94,2025-04-30
+30,Kiwi Pro,Groceries,groceries,General Mills,SKU-00030,1.7,2.49,4.93,2025-04-30
+31,Lemon Standard,Groceries,groceries,Nestle,SKU-00031,0.47,0.79,3.53,2025-04-30
+32,Milk XL,Groceries,groceries,Kellogg,SKU-00032,1.94,3.49,2.61,2025-04-30
+33,Mulberry XL,Groceries,groceries,PepsiCo,SKU-00033,3.04,4.99,4.95,2025-04-30
+34,Nescafe Coffee Standard,Groceries,groceries,General Mills,SKU-00034,5.2,7.99,4.82,2025-04-30
+35,Potatoes Premium,Groceries,groceries,Kellogg,SKU-00035,1.33,2.29,4.81,2025-04-30
+36,Protein Powder Plus,Groceries,groceries,General Mills,SKU-00036,14.46,19.99,4.18,2025-04-30
+37,Red Onions Plus,Groceries,groceries,Kellogg,SKU-00037,1.43,1.99,4.2,2025-04-30
+38,Rice Standard,Groceries,groceries,Unilever,SKU-00038,4.17,5.99,3.18,2025-04-30
+39,Soft Drinks Pro,Groceries,groceries,PepsiCo,SKU-00039,1.3,1.99,4.75,2025-04-30
+40,Strawberry Premium,Groceries,groceries,General Mills,SKU-00040,2.25,3.99,3.08,2025-04-30
+41,Tissue Paper Box Standard,Groceries,groceries,PepsiCo,SKU-00041,1.47,2.49,2.69,2025-04-30
+42,Water Plus,Groceries,groceries,General Mills,SKU-00042,0.69,0.99,4.96,2025-04-30
+43,Decoration Swing Standard,Home & Living,home-decoration,DecoLiving,SKU-00043,36.83,59.99,3.16,2025-04-30
+44,Family Tree Photo Frame Standard,Home & Living,home-decoration,Urban Decor,SKU-00044,16.5,29.99,4.53,2025-04-30
+45,House Showpiece Plant Pro,Home & Living,home-decoration,HomeStyle,SKU-00045,26.64,39.99,4.67,2025-04-30
+46,Plant Pot Pro,Home & Living,home-decoration,Urban Decor,SKU-00046,9.38,14.99,3.01,2025-04-30
+47,Table Lamp Pro,Home & Living,home-decoration,Urban Decor,SKU-00047,33.75,49.99,3.55,2025-04-30
+48,Bamboo Spatula Standard,Home & Living,kitchen-accessories,Cuisinart,SKU-00048,4.92,7.99,3.27,2025-04-30
+49,Black Aluminium Cup Premium,Home & Living,kitchen-accessories,KitchenAid,SKU-00049,3.54,5.99,4.46,2025-04-30
+50,Black Whisk XL,Home & Living,kitchen-accessories,Hamilton,SKU-00050,6.92,9.99,3.9,2025-04-30
+51,Boxed Blender Pro,Home & Living,kitchen-accessories,Prestige,SKU-00051,23.35,39.99,4.56,2025-04-30
+52,Carbon Steel Wok Pro,Home & Living,kitchen-accessories,Tefal,SKU-00052,17.47,29.99,4.05,2025-04-30
+53,Chopping Board Standard,Home & Living,kitchen-accessories,Hamilton,SKU-00053,7.64,12.99,3.7,2025-04-30
+54,Citrus Squeezer Yellow Standard,Home & Living,kitchen-accessories,Prestige,SKU-00054,6.64,8.99,4.63,2025-04-30
+55,Egg Slicer Standard,Home & Living,kitchen-accessories,Cuisinart,SKU-00055,4.77,6.99,3.09,2025-04-30
+56,Electric Stove XL,Home & Living,kitchen-accessories,Hamilton,SKU-00056,32.02,49.99,4.11,2025-04-30
+57,Fine Mesh Strainer XL,Home & Living,kitchen-accessories,Hamilton,SKU-00057,6.56,9.99,3.04,2025-04-30
+58,Fork Pro,Home & Living,kitchen-accessories,Cuisinart,SKU-00058,2.96,3.99,3.11,2025-04-30
+59,Glass Pro,Home & Living,kitchen-accessories,Hamilton,SKU-00059,3.48,4.99,4.02,2025-04-30
+60,Grater Black Standard,Home & Living,kitchen-accessories,Cuisinart,SKU-00060,6.27,10.99,3.21,2025-04-30
+61,Hand Blender Premium,Home & Living,kitchen-accessories,Tefal,SKU-00061,20.08,34.99,3.86,2025-04-30
+62,Ice Cube Tray Pro,Home & Living,kitchen-accessories,Tefal,SKU-00062,3.48,5.99,4.71,2025-04-30
+63,Kitchen Sieve Pro,Home & Living,kitchen-accessories,Prestige,SKU-00063,5.47,7.99,3.09,2025-04-30
+64,Knife Standard,Home & Living,kitchen-accessories,Tefal,SKU-00064,9.1,14.99,3.26,2025-04-30
+65,Lunch Box Premium,Home & Living,kitchen-accessories,Hamilton,SKU-00065,7.86,12.99,4.93,2025-04-30
+66,Microwave Oven Plus,Home & Living,kitchen-accessories,Prestige,SKU-00066,52.79,89.99,4.82,2025-04-30
+67,Mug Tree Stand Standard,Home & Living,kitchen-accessories,KitchenAid,SKU-00067,10.08,15.99,2.64,2025-04-30
+68,Pan Premium,Home & Living,kitchen-accessories,Cuisinart,SKU-00068,15.04,24.99,2.79,2025-04-30
+69,Plate Premium,Home & Living,kitchen-accessories,Hamilton,SKU-00069,2.26,3.99,3.65,2025-04-30
+70,Red Tongs XL,Home & Living,kitchen-accessories,Prestige,SKU-00070,3.97,6.99,4.42,2025-04-30
+71,Silver Pot With Glass Cap Plus,Home & Living,kitchen-accessories,Cuisinart,SKU-00071,29.64,39.99,3.22,2025-04-30
+72,Slotted Turner Pro,Home & Living,kitchen-accessories,Tefal,SKU-00072,5.98,8.99,3.4,2025-04-30
+73,Spice Rack XL,Home & Living,kitchen-accessories,Prestige,SKU-00073,11.18,19.99,4.87,2025-04-30
+74,Spoon XL,Home & Living,kitchen-accessories,Cuisinart,SKU-00074,3.7,4.99,4.03,2025-04-30
+75,Tray Standard,Home & Living,kitchen-accessories,Cuisinart,SKU-00075,11.02,16.99,4.62,2025-04-30
+76,Wooden Rolling Pin Plus,Home & Living,kitchen-accessories,KitchenAid,SKU-00076,7.56,11.99,2.92,2025-04-30
+77,Yellow Peeler Plus,Home & Living,kitchen-accessories,KitchenAid,SKU-00077,3.56,5.99,4.24,2025-04-30
+78,Apple MacBook Pro 14 Inch Space Grey Standard,Electronics,laptops,Apple,SKU-00078,1477.31,1999.99,3.65,2025-04-30
+79,Asus Zenbook Pro Dual Screen Laptop Plus,Electronics,laptops,Asus,SKU-00079,1040.96,1799.99,3.95,2025-04-30
+80,Huawei Matebook X Pro Standard,Electronics,laptops,Huawei,SKU-00080,943.81,1399.99,4.98,2025-04-30
+81,Lenovo Yoga 920 Plus,Electronics,laptops,Lenovo,SKU-00081,675.19,1099.99,2.86,2025-04-30
+82,New DELL XPS 13 9300 Laptop Plus,Electronics,laptops,Dell,SKU-00082,1011.11,1499.99,2.67,2025-04-30
+83,Blue & Black Check Shirt Premium,Fashion,mens-shirts,Fashion Trends,SKU-00083,17.72,29.99,3.64,2025-04-30
+84,Gigabyte Aorus Men Tshirt Plus,Fashion,mens-shirts,Gigabyte,SKU-00084,15.03,24.99,3.18,2025-04-30
+85,Man Plaid Shirt Pro,Fashion,mens-shirts,Classic Wear,SKU-00085,20.09,34.99,3.46,2025-04-30
+86,Man Short Sleeve Shirt Premium,Fashion,mens-shirts,Casual Comfort,SKU-00086,14.32,19.99,2.9,2025-04-30
+87,Men Check Shirt XL,Fashion,mens-shirts,Urban Chic,SKU-00087,19.77,27.99,2.72,2025-04-30
+88,Nike Air Jordan 1 Red And Black Pro,Fashion,mens-shoes,Nike,SKU-00088,103.75,149.99,4.77,2025-04-30
+89,Nike Baseball Cleats Standard,Fashion,mens-shoes,Nike,SKU-00089,46.31,79.99,3.88,2025-04-30
+90,Puma Future Rider Trainers Standard,Fashion,mens-shoes,Puma,SKU-00090,52.63,89.99,4.9,2025-04-30
+91,Sports Sneakers Off White & Red Standard,Fashion,mens-shoes,Off White,SKU-00091,84.05,119.99,4.77,2025-04-30
+92,Sports Sneakers Off White Red Premium,Fashion,mens-shoes,Off White,SKU-00092,76.92,109.99,4.69,2025-04-30
+93,Brown Leather Belt Watch Plus,Fashion,mens-watches,Fashion Timepieces,SKU-00093,65.46,89.99,4.19,2025-04-30
+94,Longines Master Collection Premium,Fashion,mens-watches,Longines,SKU-00094,1055.38,1499.99,3.87,2025-04-30
+95,Rolex Cellini Date Black Dial Premium,Fashion,mens-watches,Rolex,SKU-00095,5617.01,8999.99,4.97,2025-04-30
+96,Rolex Cellini Moonphase Premium,Fashion,mens-watches,Rolex,SKU-00096,8715.39,12999.99,2.58,2025-04-30
+97,Rolex Datejust Standard,Fashion,mens-watches,Rolex,SKU-00097,7889.7,10999.99,3.66,2025-04-30
+98,Rolex Submariner Watch Standard,Fashion,mens-watches,Rolex,SKU-00098,8774.58,13999.99,2.69,2025-04-30
+99,Amazon Echo Plus Premium,Electronics,mobile-accessories,Amazon,SKU-00099,62.21,99.99,4.99,2025-04-30
+100,Apple Airpods Pro,Electronics,mobile-accessories,Apple,SKU-00100,72.06,129.99,4.15,2025-04-30
+101,Apple AirPods Max Silver Plus,Electronics,mobile-accessories,Apple,SKU-00101,404.35,549.99,3.47,2025-04-30
+102,Apple Airpower Wireless Charger Standard,Electronics,mobile-accessories,Apple,SKU-00102,54.81,79.99,3.68,2025-04-30
+103,Apple HomePod Mini Cosmic Grey Standard,Electronics,mobile-accessories,Apple,SKU-00103,64.42,99.99,4.62,2025-04-30
+104,Apple iPhone Charger Premium,Electronics,mobile-accessories,Apple,SKU-00104,14.09,19.99,4.15,2025-04-30
+105,Apple MagSafe Battery Pack Plus,Electronics,mobile-accessories,Apple,SKU-00105,57.7,99.99,3.62,2025-04-30
+106,Apple Watch Series 4 Gold Premium,Electronics,mobile-accessories,Apple,SKU-00106,248.73,349.99,2.74,2025-04-30
+107,Beats Flex Wireless Earphones Plus,Electronics,mobile-accessories,Beats,SKU-00107,33.51,49.99,4.24,2025-04-30
+108,iPhone 12 Silicone Case with MagSafe Plum XL,Electronics,mobile-accessories,Apple,SKU-00108,22.28,29.99,3.62,2025-04-30
+109,Monopod Standard,Electronics,mobile-accessories,TechGear,SKU-00109,14.15,19.99,4.43,2025-04-30
+110,Selfie Lamp with iPhone Premium,Electronics,mobile-accessories,GadgetMaster,SKU-00110,8.86,14.99,3.55,2025-04-30
+111,Selfie Stick Monopod Premium,Electronics,mobile-accessories,SnapTech,SKU-00111,7.37,12.99,3.88,2025-04-30
+112,TV Studio Camera Pedestal Standard,Electronics,mobile-accessories,ProVision,SKU-00112,279.76,499.99,2.78,2025-04-30
+113,Generic Motorcycle XL,Automotive,motorcycle,Generic Motors,SKU-00113,2688.9,3999.99,4.91,2025-04-30
+114,Kawasaki Z800 Standard,Automotive,motorcycle,Kawasaki,SKU-00114,4956.35,8999.99,3.98,2025-04-30
+115,MotoGP CI.H1 Premium,Automotive,motorcycle,MotoGP,SKU-00115,10041.62,14999.99,2.97,2025-04-30
+116,Scooter Motorcycle XL,Automotive,motorcycle,ScootMaster,SKU-00116,1674.2,2999.99,2.53,2025-04-30
+117,Sportbike Motorcycle Premium,Automotive,motorcycle,SpeedMaster,SKU-00117,4752.99,7499.99,3.94,2025-04-30
+118,Attitude Super Leaves Hand Soap Standard,Beauty,skin-care,Attitude,SKU-00118,6.31,8.99,3.19,2025-04-30
+119,Olay Ultra Moisture Shea Butter Body Wash Pro,Beauty,skin-care,Olay,SKU-00119,7.71,12.99,4.51,2025-04-30
+120,Vaseline Men Body and Face Lotion Pro,Beauty,skin-care,Vaseline,SKU-00120,7.26,9.99,3.16,2025-04-30
+121,iPhone 5s Pro,Electronics,smartphones,Apple,SKU-00121,142.08,199.99,2.83,2025-04-30
+122,iPhone 6 Premium,Electronics,smartphones,Apple,SKU-00122,221.09,299.99,3.41,2025-04-30
+123,iPhone 13 Pro XL,Electronics,smartphones,Apple,SKU-00123,683.58,1099.99,4.12,2025-04-30
+124,iPhone X Plus,Electronics,smartphones,Apple,SKU-00124,644.0,899.99,2.51,2025-04-30
+125,Oppo A57 Pro,Electronics,smartphones,Oppo,SKU-00125,143.81,249.99,3.94,2025-04-30
+126,Oppo F19 Pro Plus XL,Electronics,smartphones,Oppo,SKU-00126,268.66,399.99,3.51,2025-04-30
+127,Oppo K1 Plus,Electronics,smartphones,Oppo,SKU-00127,194.31,299.99,4.25,2025-04-30
+128,Realme C35 Plus,Electronics,smartphones,Realme,SKU-00128,110.48,149.99,4.2,2025-04-30
+129,Realme X Standard,Electronics,smartphones,Realme,SKU-00129,185.43,299.99,3.7,2025-04-30
+130,Realme XT Premium,Electronics,smartphones,Realme,SKU-00130,224.68,349.99,4.58,2025-04-30
+131,Samsung Galaxy S7 XL,Electronics,smartphones,Samsung,SKU-00131,187.56,299.99,3.3,2025-04-30
+132,Samsung Galaxy S8 XL,Electronics,smartphones,Samsung,SKU-00132,309.59,499.99,4.4,2025-04-30
+133,Samsung Galaxy S10 Plus,Electronics,smartphones,Samsung,SKU-00133,499.52,699.99,3.06,2025-04-30
+134,Vivo S1 Pro,Electronics,smartphones,Vivo,SKU-00134,158.48,249.99,3.5,2025-04-30
+135,Vivo V9 XL,Electronics,smartphones,Vivo,SKU-00135,199.38,299.99,3.6,2025-04-30
+136,Vivo X21 Premium,Electronics,smartphones,Vivo,SKU-00136,371.09,499.99,4.26,2025-04-30
+137,American Football XL,Sports,sports-accessories,Puma,SKU-00137,14.0,19.99,4.91,2025-04-30
+138,Baseball Ball Pro,Sports,sports-accessories,Puma,SKU-00138,5.5,8.99,2.57,2025-04-30
+139,Baseball Glove Standard,Sports,sports-accessories,Puma,SKU-00139,14.21,24.99,3.96,2025-04-30
+140,Basketball Pro,Sports,sports-accessories,Under Armour,SKU-00140,10.61,14.99,4.66,2025-04-30
+141,Basketball Rim Pro,Sports,sports-accessories,Puma,SKU-00141,23.16,39.99,4.6,2025-04-30
+142,Cricket Ball XL,Sports,sports-accessories,Under Armour,SKU-00142,9.7,12.99,3.53,2025-04-30
+143,Cricket Bat Plus,Sports,sports-accessories,Nike,SKU-00143,16.69,29.99,3.17,2025-04-30
+144,Cricket Helmet Plus,Sports,sports-accessories,Puma,SKU-00144,28.55,44.99,4.69,2025-04-30
+145,Cricket Wicket Premium,Sports,sports-accessories,Under Armour,SKU-00145,20.23,29.99,4.73,2025-04-30
+146,Feather Shuttlecock Premium,Sports,sports-accessories,Puma,SKU-00146,3.92,5.99,2.85,2025-04-30
+147,Football Plus,Sports,sports-accessories,Adidas,SKU-00147,11.55,17.99,3.28,2025-04-30
+148,Golf Ball Plus,Sports,sports-accessories,Puma,SKU-00148,7.07,9.99,4.3,2025-04-30
+149,Iron Golf Plus,Sports,sports-accessories,Under Armour,SKU-00149,27.88,49.99,4.41,2025-04-30
+150,Metal Baseball Bat Plus,Sports,sports-accessories,Puma,SKU-00150,22.17,29.99,4.66,2025-04-30
+151,Tennis Ball Premium,Sports,sports-accessories,Under Armour,SKU-00151,5.18,6.99,4.06,2025-04-30
+152,Tennis Racket Standard,Sports,sports-accessories,Nike,SKU-00152,31.02,49.99,4.03,2025-04-30
+153,Volleyball Pro,Sports,sports-accessories,Nike,SKU-00153,8.06,11.99,3.84,2025-04-30
+154,Black Sun Glasses Standard,Fashion,sunglasses,Fashion Shades,SKU-00154,17.13,29.99,4.41,2025-04-30
+155,Classic Sun Glasses Premium,Fashion,sunglasses,Fashion Shades,SKU-00155,18.39,24.99,3.86,2025-04-30
+156,Green and Black Glasses Premium,Fashion,sunglasses,Fashion Shades,SKU-00156,23.93,34.99,4.55,2025-04-30
+157,Party Glasses Pro,Fashion,sunglasses,Fashion Fun,SKU-00157,12.06,19.99,2.79,2025-04-30
+158,Sunglasses Premium,Fashion,sunglasses,Fashion Shades,SKU-00158,16.1,22.99,3.02,2025-04-30
+159,iPad Mini 2021 Starlight Pro,Electronics,tablets,Apple,SKU-00159,357.25,499.99,3.18,2025-04-30
+160,Samsung Galaxy Tab S8 Plus Grey XL,Electronics,tablets,Samsung,SKU-00160,426.22,599.99,4.68,2025-04-30
+161,Samsung Galaxy Tab White Premium,Electronics,tablets,Samsung,SKU-00161,217.87,349.99,3.72,2025-04-30
+162,Blue Frock Plus,Fashion,tops,Zara,SKU-00162,21.62,29.99,4.17,2025-04-30
+163,Girl Summer Dress Plus,Fashion,tops,H&M,SKU-00163,13.19,19.99,4.77,2025-04-30
+164,Gray Dress Pro,Fashion,tops,Zara,SKU-00164,22.98,34.99,2.72,2025-04-30
+165,Short Frock Premium,Fashion,tops,Adidas,SKU-00165,18.57,24.99,3.23,2025-04-30
+166,Tartan Dress Premium,Fashion,tops,Zara,SKU-00166,24.72,39.99,4.05,2025-04-30
+167,300 Touring Plus,Automotive,vehicle,Chrysler,SKU-00167,20902.03,28999.99,4.05,2025-04-30
+168,Charger SXT RWD Pro,Automotive,vehicle,Dodge,SKU-00168,21715.76,32999.99,2.58,2025-04-30
+169,Dodge Hornet GT Plus Plus,Automotive,vehicle,Dodge,SKU-00169,14682.34,24999.99,2.65,2025-04-30
+170,Durango SXT RWD Standard,Automotive,vehicle,Dodge,SKU-00170,20358.28,36999.99,4.07,2025-04-30
+171,Pacifica Touring Plus,Automotive,vehicle,Chrysler,SKU-00171,21120.97,31999.99,3.62,2025-04-30
+172,Blue Women's Handbag Standard,Fashion,womens-bags,Fashionista,SKU-00172,34.25,49.99,2.92,2025-04-30
+173,Heshe Women's Leather Bag Premium,Fashion,womens-bags,Heshe,SKU-00173,79.56,129.99,4.92,2025-04-30
+174,Prada Women Bag Standard,Fashion,womens-bags,Prada,SKU-00174,410.61,599.99,2.71,2025-04-30
+175,White Faux Leather Backpack Pro,Fashion,womens-bags,Urban Chic,SKU-00175,28.28,39.99,3.36,2025-04-30
+176,Women Handbag Black Premium,Fashion,womens-bags,Elegance Collection,SKU-00176,44.87,59.99,2.89,2025-04-30
+177,Black Women's Gown Plus,Fashion,womens-dresses,Calvin Klein,SKU-00177,73.23,129.99,3.64,2025-04-30
+178,Corset Leather With Skirt Standard,Fashion,womens-dresses,H&M,SKU-00178,51.05,89.99,3.05,2025-04-30
+179,Corset With Black Skirt Plus,Fashion,womens-dresses,H&M,SKU-00179,44.59,79.99,4.52,2025-04-30
+180,Dress Pea Pro,Fashion,womens-dresses,Calvin Klein,SKU-00180,35.66,49.99,4.88,2025-04-30
+181,Marni Red & Black Suit Standard,Fashion,womens-dresses,Tommy Hilfiger,SKU-00181,120.97,179.99,4.48,2025-04-30
+182,Green Crystal Earring Standard,Fashion,womens-jewellery,Tiffany,SKU-00182,20.92,29.99,3.96,2025-04-30
+183,Green Oval Earring Premium,Fashion,womens-jewellery,Pandora,SKU-00183,17.91,24.99,3.57,2025-04-30
+184,Tropical Earring Plus,Fashion,womens-jewellery,Tiffany,SKU-00184,14.11,19.99,4.4,2025-04-30
+185,Black & Brown Slipper XL,Fashion,womens-shoes,Comfort Trends,SKU-00185,13.98,19.99,2.53,2025-04-30
+186,Calvin Klein Heel Shoes Plus,Fashion,womens-shoes,Calvin Klein,SKU-00186,57.19,79.99,4.92,2025-04-30
+187,Golden Shoes Woman Premium,Fashion,womens-shoes,Fashion Diva,SKU-00187,35.66,49.99,3.26,2025-04-30
+188,Pampi Shoes Plus,Fashion,womens-shoes,Pampi,SKU-00188,20.83,29.99,3.05,2025-04-30
+189,Red Shoes Premium,Fashion,womens-shoes,Fashion Express,SKU-00189,24.67,34.99,3.25,2025-04-30
+190,IWC Ingenieur Automatic Steel Standard,Fashion,womens-watches,IWC,SKU-00190,3476.03,4999.99,2.93,2025-04-30
+191,Rolex Cellini Moonphase Pro,Fashion,womens-watches,Rolex,SKU-00191,9289.73,15999.99,3.83,2025-04-30
+192,Rolex Datejust Women XL,Fashion,womens-watches,Rolex,SKU-00192,7716.3,10999.99,2.86,2025-04-30
+193,Watch Gold for Women Premium,Fashion,womens-watches,Fashion Gold,SKU-00193,460.87,799.99,4.24,2025-04-30
+194,Women's Wrist Watch Plus,Fashion,womens-watches,Fashion Co.,SKU-00194,75.46,129.99,3.52,2025-04-30
+195,Essence Mascara Lash Princess Standard,Beauty,beauty,Essence,SKU-00195,6.16,9.99,2.56,2025-04-30
+196,Eyeshadow Palette with Mirror Standard,Beauty,beauty,Glamour Beauty,SKU-00196,11.58,19.99,2.86,2025-04-30
+197,Powder Canister Premium,Beauty,beauty,Velvet Touch,SKU-00197,10.93,14.99,4.64,2025-04-30
+198,Red Lipstick XL,Beauty,beauty,Chic Cosmetics,SKU-00198,9.38,12.99,4.36,2025-04-30
+199,Red Nail Polish Premium,Beauty,beauty,Nail Couture,SKU-00199,6.53,8.99,4.32,2025-04-30
+200,Calvin Klein CK One Standard,Beauty,fragrances,Calvin Klein,SKU-00200,30.89,49.99,4.37,2025-04-30
+201,Chanel Coco Noir Eau De Premium,Beauty,fragrances,Chanel,SKU-00201,72.85,129.99,4.26,2025-04-30
+202,Dior J'adore Plus,Beauty,fragrances,Dior,SKU-00202,49.93,89.99,3.8,2025-04-30
+203,Dolce Shine Eau de Pro,Beauty,fragrances,Dolce & Gabbana,SKU-00203,48.26,69.99,3.96,2025-04-30
+204,Gucci Bloom Eau de Standard,Beauty,fragrances,Gucci,SKU-00204,58.92,79.99,2.74,2025-04-30
+205,Annibale Colombo Bed Premium,Home & Living,furniture,Annibale Colombo,SKU-00205,1284.75,1899.99,4.77,2025-04-30
+206,Annibale Colombo Sofa XL,Home & Living,furniture,Annibale Colombo,SKU-00206,1423.52,2499.99,3.92,2025-04-30
+207,Bedside Table African Cherry Premium,Home & Living,furniture,Furniture Co.,SKU-00207,167.68,299.99,2.87,2025-04-30
+208,Knoll Saarinen Executive Conference Chair Plus,Home & Living,furniture,Knoll,SKU-00208,343.73,499.99,4.88,2025-04-30
+209,Wooden Bathroom Sink With Mirror Plus,Home & Living,furniture,Bath Trends,SKU-00209,492.3,799.99,3.59,2025-04-30
+210,Apple Premium,Groceries,groceries,Kellogg,SKU-00210,1.26,1.99,4.19,2025-04-30
+211,Beef Steak Premium,Groceries,groceries,Nestle,SKU-00211,7.44,12.99,4.47,2025-04-30
+212,Cat Food Pro,Groceries,groceries,PepsiCo,SKU-00212,6.05,8.99,3.13,2025-04-30
+213,Chicken Meat XL,Groceries,groceries,PepsiCo,SKU-00213,6.77,9.99,3.19,2025-04-30
+214,Cooking Oil Pro,Groceries,groceries,PepsiCo,SKU-00214,3.2,4.99,4.8,2025-04-30
+215,Cucumber Plus,Groceries,groceries,Kellogg,SKU-00215,1.06,1.49,4.07,2025-04-30
+216,Dog Food Standard,Groceries,groceries,Nestle,SKU-00216,8.06,10.99,4.55,2025-04-30
+217,Eggs Standard,Groceries,groceries,Kellogg,SKU-00217,1.65,2.99,2.53,2025-04-30
+218,Fish Steak Plus,Groceries,groceries,PepsiCo,SKU-00218,10.77,14.99,3.78,2025-04-30
+219,Green Bell Pepper Standard,Groceries,groceries,Unilever,SKU-00219,0.82,1.29,3.25,2025-04-30
+220,Green Chili Pepper XL,Groceries,groceries,General Mills,SKU-00220,0.67,0.99,3.66,2025-04-30
+221,Honey Jar Standard,Groceries,groceries,Nestle,SKU-00221,4.34,6.99,3.97,2025-04-30
+222,Ice Cream Standard,Groceries,groceries,PepsiCo,SKU-00222,3.33,5.49,3.39,2025-04-30
+223,Juice Standard,Groceries,groceries,Nestle,SKU-00223,2.36,3.99,3.94,2025-04-30
+224,Kiwi Pro,Groceries,groceries,PepsiCo,SKU-00224,1.8,2.49,4.93,2025-04-30
+225,Lemon Standard,Groceries,groceries,Unilever,SKU-00225,0.54,0.79,3.53,2025-04-30
+226,Milk Plus,Groceries,groceries,Kellogg,SKU-00226,2.27,3.49,2.61,2025-04-30
+227,Mulberry Premium,Groceries,groceries,Nestle,SKU-00227,2.95,4.99,4.95,2025-04-30
+228,Nescafe Coffee Pro,Groceries,groceries,Unilever,SKU-00228,5.81,7.99,4.82,2025-04-30
+229,Potatoes Pro,Groceries,groceries,Kellogg,SKU-00229,1.5,2.29,4.81,2025-04-30
+230,Protein Powder XL,Groceries,groceries,PepsiCo,SKU-00230,11.17,19.99,4.18,2025-04-30
+231,Red Onions Standard,Groceries,groceries,Unilever,SKU-00231,1.12,1.99,4.2,2025-04-30
+232,Rice Premium,Groceries,groceries,PepsiCo,SKU-00232,3.54,5.99,3.18,2025-04-30
+233,Soft Drinks XL,Groceries,groceries,General Mills,SKU-00233,1.41,1.99,4.75,2025-04-30
+234,Strawberry XL,Groceries,groceries,Nestle,SKU-00234,2.35,3.99,3.08,2025-04-30
+235,Tissue Paper Box Plus,Groceries,groceries,General Mills,SKU-00235,1.6,2.49,2.69,2025-04-30
+236,Water Plus,Groceries,groceries,Kellogg,SKU-00236,0.58,0.99,4.96,2025-04-30
+237,Decoration Swing Plus,Home & Living,home-decoration,HomeStyle,SKU-00237,38.97,59.99,3.16,2025-04-30
+238,Family Tree Photo Frame Pro,Home & Living,home-decoration,DecoLiving,SKU-00238,17.21,29.99,4.53,2025-04-30
+239,House Showpiece Plant Standard,Home & Living,home-decoration,IKEA,SKU-00239,29.67,39.99,4.67,2025-04-30
+240,Plant Pot Standard,Home & Living,home-decoration,HomeStyle,SKU-00240,11.19,14.99,3.01,2025-04-30
+241,Table Lamp Plus,Home & Living,home-decoration,Urban Decor,SKU-00241,28.98,49.99,3.55,2025-04-30
+242,Bamboo Spatula Standard,Home & Living,kitchen-accessories,Hamilton,SKU-00242,4.72,7.99,3.27,2025-04-30
+243,Black Aluminium Cup Plus,Home & Living,kitchen-accessories,KitchenAid,SKU-00243,4.33,5.99,4.46,2025-04-30
+244,Black Whisk Pro,Home & Living,kitchen-accessories,Cuisinart,SKU-00244,5.71,9.99,3.9,2025-04-30
+245,Boxed Blender Pro,Home & Living,kitchen-accessories,Hamilton,SKU-00245,29.48,39.99,4.56,2025-04-30
+246,Carbon Steel Wok Plus,Home & Living,kitchen-accessories,Cuisinart,SKU-00246,20.03,29.99,4.05,2025-04-30
+247,Chopping Board Plus,Home & Living,kitchen-accessories,Hamilton,SKU-00247,8.77,12.99,3.7,2025-04-30
+248,Citrus Squeezer Yellow Pro,Home & Living,kitchen-accessories,Tefal,SKU-00248,4.97,8.99,4.63,2025-04-30
+249,Egg Slicer Pro,Home & Living,kitchen-accessories,Tefal,SKU-00249,4.67,6.99,3.09,2025-04-30
+250,Electric Stove Pro,Home & Living,kitchen-accessories,KitchenAid,SKU-00250,33.26,49.99,4.11,2025-04-30
+251,Fine Mesh Strainer Plus,Home & Living,kitchen-accessories,Prestige,SKU-00251,6.97,9.99,3.04,2025-04-30
+252,Fork Standard,Home & Living,kitchen-accessories,Cuisinart,SKU-00252,2.56,3.99,3.11,2025-04-30
+253,Glass XL,Home & Living,kitchen-accessories,Tefal,SKU-00253,3.09,4.99,4.02,2025-04-30
+254,Grater Black Standard,Home & Living,kitchen-accessories,KitchenAid,SKU-00254,7.94,10.99,3.21,2025-04-30
+255,Hand Blender XL,Home & Living,kitchen-accessories,Cuisinart,SKU-00255,24.16,34.99,3.86,2025-04-30
+256,Ice Cube Tray XL,Home & Living,kitchen-accessories,Prestige,SKU-00256,4.49,5.99,4.71,2025-04-30
+257,Kitchen Sieve Pro,Home & Living,kitchen-accessories,Hamilton,SKU-00257,5.72,7.99,3.09,2025-04-30
+258,Knife XL,Home & Living,kitchen-accessories,Hamilton,SKU-00258,10.21,14.99,3.26,2025-04-30
+259,Lunch Box XL,Home & Living,kitchen-accessories,Prestige,SKU-00259,9.57,12.99,4.93,2025-04-30
+260,Microwave Oven Standard,Home & Living,kitchen-accessories,Tefal,SKU-00260,60.81,89.99,4.82,2025-04-30
+261,Mug Tree Stand XL,Home & Living,kitchen-accessories,Hamilton,SKU-00261,11.54,15.99,2.64,2025-04-30
+262,Pan Premium,Home & Living,kitchen-accessories,KitchenAid,SKU-00262,17.23,24.99,2.79,2025-04-30
+263,Plate Premium,Home & Living,kitchen-accessories,Tefal,SKU-00263,2.47,3.99,3.65,2025-04-30
+264,Red Tongs Standard,Home & Living,kitchen-accessories,Prestige,SKU-00264,5.19,6.99,4.42,2025-04-30
+265,Silver Pot With Glass Cap Premium,Home & Living,kitchen-accessories,Tefal,SKU-00265,22.06,39.99,3.22,2025-04-30
+266,Slotted Turner Premium,Home & Living,kitchen-accessories,Cuisinart,SKU-00266,6.01,8.99,3.4,2025-04-30
+267,Spice Rack Pro,Home & Living,kitchen-accessories,Cuisinart,SKU-00267,12.43,19.99,4.87,2025-04-30
+268,Spoon Premium,Home & Living,kitchen-accessories,Hamilton,SKU-00268,3.42,4.99,4.03,2025-04-30
+269,Tray XL,Home & Living,kitchen-accessories,Tefal,SKU-00269,9.72,16.99,4.62,2025-04-30
+270,Wooden Rolling Pin Premium,Home & Living,kitchen-accessories,Tefal,SKU-00270,8.41,11.99,2.92,2025-04-30
+271,Yellow Peeler Standard,Home & Living,kitchen-accessories,Tefal,SKU-00271,3.46,5.99,4.24,2025-04-30
+272,Apple MacBook Pro 14 Inch Space Grey XL,Electronics,laptops,Apple,SKU-00272,1488.15,1999.99,3.65,2025-04-30
+273,Asus Zenbook Pro Dual Screen Laptop Pro,Electronics,laptops,Asus,SKU-00273,1138.23,1799.99,3.95,2025-04-30
+274,Huawei Matebook X Pro Standard,Electronics,laptops,Huawei,SKU-00274,778.27,1399.99,4.98,2025-04-30
+275,Lenovo Yoga 920 XL,Electronics,laptops,Lenovo,SKU-00275,823.14,1099.99,2.86,2025-04-30
+276,New DELL XPS 13 9300 Laptop XL,Electronics,laptops,Dell,SKU-00276,1070.27,1499.99,2.67,2025-04-30
+277,Blue & Black Check Shirt Plus,Fashion,mens-shirts,Fashion Trends,SKU-00277,20.1,29.99,3.64,2025-04-30
+278,Gigabyte Aorus Men Tshirt Standard,Fashion,mens-shirts,Gigabyte,SKU-00278,16.38,24.99,3.18,2025-04-30
+279,Man Plaid Shirt Pro,Fashion,mens-shirts,Classic Wear,SKU-00279,21.2,34.99,3.46,2025-04-30
+280,Man Short Sleeve Shirt Plus,Fashion,mens-shirts,Casual Comfort,SKU-00280,12.22,19.99,2.9,2025-04-30
+281,Men Check Shirt Plus,Fashion,mens-shirts,Urban Chic,SKU-00281,20.23,27.99,2.72,2025-04-30
+282,Nike Air Jordan 1 Red And Black XL,Fashion,mens-shoes,Nike,SKU-00282,104.23,149.99,4.77,2025-04-30
+283,Nike Baseball Cleats Standard,Fashion,mens-shoes,Nike,SKU-00283,48.44,79.99,3.88,2025-04-30
+284,Puma Future Rider Trainers Standard,Fashion,mens-shoes,Puma,SKU-00284,60.25,89.99,4.9,2025-04-30
+285,Sports Sneakers Off White & Red Standard,Fashion,mens-shoes,Off White,SKU-00285,69.43,119.99,4.77,2025-04-30
+286,Sports Sneakers Off White Red Premium,Fashion,mens-shoes,Off White,SKU-00286,64.24,109.99,4.69,2025-04-30
+287,Brown Leather Belt Watch XL,Fashion,mens-watches,Fashion Timepieces,SKU-00287,61.98,89.99,4.19,2025-04-30
+288,Longines Master Collection Premium,Fashion,mens-watches,Longines,SKU-00288,957.6,1499.99,3.87,2025-04-30
+289,Rolex Cellini Date Black Dial Pro,Fashion,mens-watches,Rolex,SKU-00289,6289.89,8999.99,4.97,2025-04-30
+290,Rolex Cellini Moonphase Pro,Fashion,mens-watches,Rolex,SKU-00290,9251.45,12999.99,2.58,2025-04-30
+291,Rolex Datejust Pro,Fashion,mens-watches,Rolex,SKU-00291,7846.52,10999.99,3.66,2025-04-30
+292,Rolex Submariner Watch Plus,Fashion,mens-watches,Rolex,SKU-00292,8842.17,13999.99,2.69,2025-04-30
+293,Amazon Echo Plus Pro,Electronics,mobile-accessories,Amazon,SKU-00293,64.84,99.99,4.99,2025-04-30
+294,Apple Airpods Premium,Electronics,mobile-accessories,Apple,SKU-00294,83.68,129.99,4.15,2025-04-30
+295,Apple AirPods Max Silver XL,Electronics,mobile-accessories,Apple,SKU-00295,321.69,549.99,3.47,2025-04-30
+296,Apple Airpower Wireless Charger Standard,Electronics,mobile-accessories,Apple,SKU-00296,56.24,79.99,3.68,2025-04-30
+297,Apple HomePod Mini Cosmic Grey Pro,Electronics,mobile-accessories,Apple,SKU-00297,73.68,99.99,4.62,2025-04-30
+298,Apple iPhone Charger Standard,Electronics,mobile-accessories,Apple,SKU-00298,14.15,19.99,4.15,2025-04-30
+299,Apple MagSafe Battery Pack Plus,Electronics,mobile-accessories,Apple,SKU-00299,57.79,99.99,3.62,2025-04-30
+300,Apple Watch Series 4 Gold Standard,Electronics,mobile-accessories,Apple,SKU-00300,222.47,349.99,2.74,2025-04-30
+301,Beats Flex Wireless Earphones Plus,Electronics,mobile-accessories,Beats,SKU-00301,32.17,49.99,4.24,2025-04-30
+302,iPhone 12 Silicone Case with MagSafe Plum Standard,Electronics,mobile-accessories,Apple,SKU-00302,22.47,29.99,3.62,2025-04-30
+303,Monopod Standard,Electronics,mobile-accessories,TechGear,SKU-00303,12.45,19.99,4.43,2025-04-30
+304,Selfie Lamp with iPhone Plus,Electronics,mobile-accessories,GadgetMaster,SKU-00304,9.29,14.99,3.55,2025-04-30
+305,Selfie Stick Monopod XL,Electronics,mobile-accessories,SnapTech,SKU-00305,9.33,12.99,3.88,2025-04-30
+306,TV Studio Camera Pedestal Plus,Electronics,mobile-accessories,ProVision,SKU-00306,334.51,499.99,2.78,2025-04-30
+307,Generic Motorcycle Pro,Automotive,motorcycle,Generic Motors,SKU-00307,2483.81,3999.99,4.91,2025-04-30
+308,Kawasaki Z800 Standard,Automotive,motorcycle,Kawasaki,SKU-00308,6472.99,8999.99,3.98,2025-04-30
+309,MotoGP CI.H1 Standard,Automotive,motorcycle,MotoGP,SKU-00309,10131.64,14999.99,2.97,2025-04-30
+310,Scooter Motorcycle Plus,Automotive,motorcycle,ScootMaster,SKU-00310,2215.27,2999.99,2.53,2025-04-30
+311,Sportbike Motorcycle Pro,Automotive,motorcycle,SpeedMaster,SKU-00311,4591.05,7499.99,3.94,2025-04-30
+312,Attitude Super Leaves Hand Soap Standard,Beauty,skin-care,Attitude,SKU-00312,6.56,8.99,3.19,2025-04-30
+313,Olay Ultra Moisture Shea Butter Body Wash Standard,Beauty,skin-care,Olay,SKU-00313,8.83,12.99,4.51,2025-04-30
+314,Vaseline Men Body and Face Lotion XL,Beauty,skin-care,Vaseline,SKU-00314,5.88,9.99,3.16,2025-04-30
+315,iPhone 5s Plus,Electronics,smartphones,Apple,SKU-00315,147.72,199.99,2.83,2025-04-30
+316,iPhone 6 XL,Electronics,smartphones,Apple,SKU-00316,199.45,299.99,3.41,2025-04-30
+317,iPhone 13 Pro Pro,Electronics,smartphones,Apple,SKU-00317,772.33,1099.99,4.12,2025-04-30
+318,iPhone X Plus,Electronics,smartphones,Apple,SKU-00318,513.99,899.99,2.51,2025-04-30
+319,Oppo A57 Plus,Electronics,smartphones,Oppo,SKU-00319,160.92,249.99,3.94,2025-04-30
+320,Oppo F19 Pro Plus Premium,Electronics,smartphones,Oppo,SKU-00320,260.47,399.99,3.51,2025-04-30
+321,Oppo K1 Standard,Electronics,smartphones,Oppo,SKU-00321,197.38,299.99,4.25,2025-04-30
+322,Realme C35 XL,Electronics,smartphones,Realme,SKU-00322,99.92,149.99,4.2,2025-04-30
+323,Realme X Standard,Electronics,smartphones,Realme,SKU-00323,189.16,299.99,3.7,2025-04-30
+324,Realme XT Standard,Electronics,smartphones,Realme,SKU-00324,254.27,349.99,4.58,2025-04-30
+325,Samsung Galaxy S7 XL,Electronics,smartphones,Samsung,SKU-00325,202.88,299.99,3.3,2025-04-30
+326,Samsung Galaxy S8 Pro,Electronics,smartphones,Samsung,SKU-00326,283.31,499.99,4.4,2025-04-30
+327,Samsung Galaxy S10 XL,Electronics,smartphones,Samsung,SKU-00327,431.79,699.99,3.06,2025-04-30
+328,Vivo S1 Premium,Electronics,smartphones,Vivo,SKU-00328,153.82,249.99,3.5,2025-04-30
+329,Vivo V9 Standard,Electronics,smartphones,Vivo,SKU-00329,196.01,299.99,3.6,2025-04-30
+330,Vivo X21 Standard,Electronics,smartphones,Vivo,SKU-00330,282.91,499.99,4.26,2025-04-30
+331,American Football Standard,Sports,sports-accessories,Nike,SKU-00331,13.03,19.99,4.91,2025-04-30
+332,Baseball Ball Plus,Sports,sports-accessories,Adidas,SKU-00332,6.67,8.99,2.57,2025-04-30
+333,Baseball Glove Pro,Sports,sports-accessories,Puma,SKU-00333,15.22,24.99,3.96,2025-04-30
+334,Basketball Premium,Sports,sports-accessories,Adidas,SKU-00334,8.79,14.99,4.66,2025-04-30
+335,Basketball Rim Pro,Sports,sports-accessories,Nike,SKU-00335,25.9,39.99,4.6,2025-04-30
+336,Cricket Ball Pro,Sports,sports-accessories,Puma,SKU-00336,8.89,12.99,3.53,2025-04-30
+337,Cricket Bat Premium,Sports,sports-accessories,Puma,SKU-00337,22.19,29.99,3.17,2025-04-30
+338,Cricket Helmet Plus,Sports,sports-accessories,Puma,SKU-00338,28.52,44.99,4.69,2025-04-30
+339,Cricket Wicket Standard,Sports,sports-accessories,Nike,SKU-00339,18.91,29.99,4.73,2025-04-30
+340,Feather Shuttlecock Pro,Sports,sports-accessories,Adidas,SKU-00340,3.54,5.99,2.85,2025-04-30
+341,Football Standard,Sports,sports-accessories,Puma,SKU-00341,10.34,17.99,3.28,2025-04-30
+342,Golf Ball Pro,Sports,sports-accessories,Puma,SKU-00342,5.67,9.99,4.3,2025-04-30
+343,Iron Golf Plus,Sports,sports-accessories,Puma,SKU-00343,37.47,49.99,4.41,2025-04-30
+344,Metal Baseball Bat Standard,Sports,sports-accessories,Adidas,SKU-00344,21.26,29.99,4.66,2025-04-30
+345,Tennis Ball Plus,Sports,sports-accessories,Puma,SKU-00345,3.98,6.99,4.06,2025-04-30
+346,Tennis Racket Standard,Sports,sports-accessories,Puma,SKU-00346,31.63,49.99,4.03,2025-04-30
+347,Volleyball Plus,Sports,sports-accessories,Nike,SKU-00347,7.01,11.99,3.84,2025-04-30
+348,Black Sun Glasses Premium,Fashion,sunglasses,Fashion Shades,SKU-00348,21.23,29.99,4.41,2025-04-30
+349,Classic Sun Glasses Plus,Fashion,sunglasses,Fashion Shades,SKU-00349,14.34,24.99,3.86,2025-04-30
+350,Green and Black Glasses XL,Fashion,sunglasses,Fashion Shades,SKU-00350,25.32,34.99,4.55,2025-04-30
+351,Party Glasses XL,Fashion,sunglasses,Fashion Fun,SKU-00351,14.4,19.99,2.79,2025-04-30
+352,Sunglasses Plus,Fashion,sunglasses,Fashion Shades,SKU-00352,15.77,22.99,3.02,2025-04-30
+353,iPad Mini 2021 Starlight XL,Electronics,tablets,Apple,SKU-00353,338.7,499.99,3.18,2025-04-30
+354,Samsung Galaxy Tab S8 Plus Grey XL,Electronics,tablets,Samsung,SKU-00354,356.96,599.99,4.68,2025-04-30
+355,Samsung Galaxy Tab White XL,Electronics,tablets,Samsung,SKU-00355,200.93,349.99,3.72,2025-04-30
+356,Blue Frock Pro,Fashion,tops,Adidas,SKU-00356,18.9,29.99,4.17,2025-04-30
+357,Girl Summer Dress Standard,Fashion,tops,Nike,SKU-00357,14.71,19.99,4.77,2025-04-30
+358,Gray Dress XL,Fashion,tops,Adidas,SKU-00358,24.56,34.99,2.72,2025-04-30
+359,Short Frock Pro,Fashion,tops,Adidas,SKU-00359,15.78,24.99,3.23,2025-04-30
+360,Tartan Dress Standard,Fashion,tops,H&M,SKU-00360,24.41,39.99,4.05,2025-04-30
+361,300 Touring XL,Automotive,vehicle,Chrysler,SKU-00361,21459.55,28999.99,4.05,2025-04-30
+362,Charger SXT RWD XL,Automotive,vehicle,Dodge,SKU-00362,19359.72,32999.99,2.58,2025-04-30
+363,Dodge Hornet GT Plus XL,Automotive,vehicle,Dodge,SKU-00363,15077.17,24999.99,2.65,2025-04-30
+364,Durango SXT RWD Pro,Automotive,vehicle,Dodge,SKU-00364,21842.83,36999.99,4.07,2025-04-30
+365,Pacifica Touring XL,Automotive,vehicle,Chrysler,SKU-00365,18371.55,31999.99,3.62,2025-04-30
+366,Blue Women's Handbag Plus,Fashion,womens-bags,Fashionista,SKU-00366,30.63,49.99,2.92,2025-04-30
+367,Heshe Women's Leather Bag Premium,Fashion,womens-bags,Heshe,SKU-00367,85.52,129.99,4.92,2025-04-30
+368,Prada Women Bag Premium,Fashion,womens-bags,Prada,SKU-00368,372.67,599.99,2.71,2025-04-30
+369,White Faux Leather Backpack Plus,Fashion,womens-bags,Urban Chic,SKU-00369,22.53,39.99,3.36,2025-04-30
+370,Women Handbag Black Standard,Fashion,womens-bags,Elegance Collection,SKU-00370,42.26,59.99,2.89,2025-04-30
+371,Black Women's Gown XL,Fashion,womens-dresses,Calvin Klein,SKU-00371,81.87,129.99,3.64,2025-04-30
+372,Corset Leather With Skirt Plus,Fashion,womens-dresses,Tommy Hilfiger,SKU-00372,52.69,89.99,3.05,2025-04-30
+373,Corset With Black Skirt Premium,Fashion,womens-dresses,Tommy Hilfiger,SKU-00373,47.04,79.99,4.52,2025-04-30
+374,Dress Pea Plus,Fashion,womens-dresses,Tommy Hilfiger,SKU-00374,35.83,49.99,4.88,2025-04-30
+375,Marni Red & Black Suit XL,Fashion,womens-dresses,Tommy Hilfiger,SKU-00375,107.32,179.99,4.48,2025-04-30
+376,Green Crystal Earring Premium,Fashion,womens-jewellery,Swarovski,SKU-00376,18.25,29.99,3.96,2025-04-30
+377,Green Oval Earring Pro,Fashion,womens-jewellery,Swarovski,SKU-00377,18.43,24.99,3.57,2025-04-30
+378,Tropical Earring Pro,Fashion,womens-jewellery,Swarovski,SKU-00378,13.62,19.99,4.4,2025-04-30
+379,Black & Brown Slipper Premium,Fashion,womens-shoes,Comfort Trends,SKU-00379,13.77,19.99,2.53,2025-04-30
+380,Calvin Klein Heel Shoes Plus,Fashion,womens-shoes,Calvin Klein,SKU-00380,49.62,79.99,4.92,2025-04-30
+381,Golden Shoes Woman XL,Fashion,womens-shoes,Fashion Diva,SKU-00381,36.12,49.99,3.26,2025-04-30
+382,Pampi Shoes Plus,Fashion,womens-shoes,Pampi,SKU-00382,19.82,29.99,3.05,2025-04-30
+383,Red Shoes Plus,Fashion,womens-shoes,Fashion Express,SKU-00383,23.03,34.99,3.25,2025-04-30
+384,IWC Ingenieur Automatic Steel Pro,Fashion,womens-watches,IWC,SKU-00384,3527.35,4999.99,2.93,2025-04-30
+385,Rolex Cellini Moonphase XL,Fashion,womens-watches,Rolex,SKU-00385,9959.72,15999.99,3.83,2025-04-30
+386,Rolex Datejust Women XL,Fashion,womens-watches,Rolex,SKU-00386,8188.54,10999.99,2.86,2025-04-30
+387,Watch Gold for Women Pro,Fashion,womens-watches,Fashion Gold,SKU-00387,515.91,799.99,4.24,2025-04-30
+388,Women's Wrist Watch Pro,Fashion,womens-watches,Fashion Co.,SKU-00388,87.78,129.99,3.52,2025-04-30
+389,Essence Mascara Lash Princess Standard,Beauty,beauty,Essence,SKU-00389,6.96,9.99,2.56,2025-04-30
+390,Eyeshadow Palette with Mirror Standard,Beauty,beauty,Glamour Beauty,SKU-00390,12.7,19.99,2.86,2025-04-30
+391,Powder Canister Pro,Beauty,beauty,Velvet Touch,SKU-00391,10.7,14.99,4.64,2025-04-30
+392,Red Lipstick XL,Beauty,beauty,Chic Cosmetics,SKU-00392,8.36,12.99,4.36,2025-04-30
+393,Red Nail Polish Plus,Beauty,beauty,Nail Couture,SKU-00393,5.24,8.99,4.32,2025-04-30
+394,Calvin Klein CK One Pro,Beauty,fragrances,Calvin Klein,SKU-00394,28.69,49.99,4.37,2025-04-30
+395,Chanel Coco Noir Eau De Standard,Beauty,fragrances,Chanel,SKU-00395,97.09,129.99,4.26,2025-04-30
+396,Dior J'adore Premium,Beauty,fragrances,Dior,SKU-00396,49.58,89.99,3.8,2025-04-30
+397,Dolce Shine Eau de Pro,Beauty,fragrances,Dolce & Gabbana,SKU-00397,47.98,69.99,3.96,2025-04-30
+398,Gucci Bloom Eau de Pro,Beauty,fragrances,Gucci,SKU-00398,46.65,79.99,2.74,2025-04-30
+399,Annibale Colombo Bed Premium,Home & Living,furniture,Annibale Colombo,SKU-00399,1417.83,1899.99,4.77,2025-04-30
+400,Annibale Colombo Sofa Standard,Home & Living,furniture,Annibale Colombo,SKU-00400,1835.09,2499.99,3.92,2025-04-30
+401,Bedside Table African Cherry Plus,Home & Living,furniture,Furniture Co.,SKU-00401,177.71,299.99,2.87,2025-04-30
+402,Knoll Saarinen Executive Conference Chair Plus,Home & Living,furniture,Knoll,SKU-00402,292.68,499.99,4.88,2025-04-30
+403,Wooden Bathroom Sink With Mirror XL,Home & Living,furniture,Bath Trends,SKU-00403,473.06,799.99,3.59,2025-04-30
+404,Apple Pro,Groceries,groceries,PepsiCo,SKU-00404,1.46,1.99,4.19,2025-04-30
+405,Beef Steak Premium,Groceries,groceries,General Mills,SKU-00405,9.21,12.99,4.47,2025-04-30
+406,Cat Food XL,Groceries,groceries,Unilever,SKU-00406,5.8,8.99,3.13,2025-04-30
+407,Chicken Meat Premium,Groceries,groceries,PepsiCo,SKU-00407,6.87,9.99,3.19,2025-04-30
+408,Cooking Oil Premium,Groceries,groceries,Nestle,SKU-00408,3.44,4.99,4.8,2025-04-30
+409,Cucumber Pro,Groceries,groceries,Nestle,SKU-00409,0.98,1.49,4.07,2025-04-30
+410,Dog Food Plus,Groceries,groceries,Kellogg,SKU-00410,7.0,10.99,4.55,2025-04-30
+411,Eggs Standard,Groceries,groceries,Nestle,SKU-00411,2.12,2.99,2.53,2025-04-30
+412,Fish Steak Premium,Groceries,groceries,General Mills,SKU-00412,10.5,14.99,3.78,2025-04-30
+413,Green Bell Pepper Standard,Groceries,groceries,PepsiCo,SKU-00413,0.76,1.29,3.25,2025-04-30
+414,Green Chili Pepper Plus,Groceries,groceries,Kellogg,SKU-00414,0.62,0.99,3.66,2025-04-30
+415,Honey Jar Premium,Groceries,groceries,PepsiCo,SKU-00415,4.67,6.99,3.97,2025-04-30
+416,Ice Cream Plus,Groceries,groceries,Nestle,SKU-00416,3.53,5.49,3.39,2025-04-30
+417,Juice Plus,Groceries,groceries,General Mills,SKU-00417,2.63,3.99,3.94,2025-04-30
+418,Kiwi Standard,Groceries,groceries,Nestle,SKU-00418,1.46,2.49,4.93,2025-04-30
+419,Lemon Pro,Groceries,groceries,Kellogg,SKU-00419,0.57,0.79,3.53,2025-04-30
+420,Milk XL,Groceries,groceries,PepsiCo,SKU-00420,1.98,3.49,2.61,2025-04-30
+421,Mulberry Premium,Groceries,groceries,Kellogg,SKU-00421,3.12,4.99,4.95,2025-04-30
+422,Nescafe Coffee XL,Groceries,groceries,PepsiCo,SKU-00422,4.96,7.99,4.82,2025-04-30
+423,Potatoes Standard,Groceries,groceries,PepsiCo,SKU-00423,1.68,2.29,4.81,2025-04-30
+424,Protein Powder Premium,Groceries,groceries,Kellogg,SKU-00424,14.06,19.99,4.18,2025-04-30
+425,Red Onions Pro,Groceries,groceries,Unilever,SKU-00425,1.11,1.99,4.2,2025-04-30
+426,Rice Pro,Groceries,groceries,Kellogg,SKU-00426,3.58,5.99,3.18,2025-04-30
+427,Soft Drinks Standard,Groceries,groceries,Nestle,SKU-00427,1.17,1.99,4.75,2025-04-30
+428,Strawberry Pro,Groceries,groceries,General Mills,SKU-00428,2.94,3.99,3.08,2025-04-30
+429,Tissue Paper Box Pro,Groceries,groceries,General Mills,SKU-00429,1.39,2.49,2.69,2025-04-30
+430,Water Standard,Groceries,groceries,PepsiCo,SKU-00430,0.7,0.99,4.96,2025-04-30
+431,Decoration Swing Pro,Home & Living,home-decoration,IKEA,SKU-00431,35.6,59.99,3.16,2025-04-30
+432,Family Tree Photo Frame Plus,Home & Living,home-decoration,HomeStyle,SKU-00432,21.85,29.99,4.53,2025-04-30
+433,House Showpiece Plant Plus,Home & Living,home-decoration,Urban Decor,SKU-00433,22.25,39.99,4.67,2025-04-30
+434,Plant Pot Pro,Home & Living,home-decoration,DecoLiving,SKU-00434,10.69,14.99,3.01,2025-04-30
+435,Table Lamp Premium,Home & Living,home-decoration,HomeStyle,SKU-00435,33.46,49.99,3.55,2025-04-30
+436,Bamboo Spatula Pro,Home & Living,kitchen-accessories,Prestige,SKU-00436,4.96,7.99,3.27,2025-04-30
+437,Black Aluminium Cup Standard,Home & Living,kitchen-accessories,KitchenAid,SKU-00437,3.69,5.99,4.46,2025-04-30
+438,Black Whisk Standard,Home & Living,kitchen-accessories,Tefal,SKU-00438,5.51,9.99,3.9,2025-04-30
+439,Boxed Blender XL,Home & Living,kitchen-accessories,KitchenAid,SKU-00439,26.25,39.99,4.56,2025-04-30
+440,Carbon Steel Wok XL,Home & Living,kitchen-accessories,Tefal,SKU-00440,21.3,29.99,4.05,2025-04-30
+441,Chopping Board Premium,Home & Living,kitchen-accessories,Cuisinart,SKU-00441,8.72,12.99,3.7,2025-04-30
+442,Citrus Squeezer Yellow Standard,Home & Living,kitchen-accessories,Hamilton,SKU-00442,6.42,8.99,4.63,2025-04-30
+443,Egg Slicer Pro,Home & Living,kitchen-accessories,KitchenAid,SKU-00443,5.22,6.99,3.09,2025-04-30
+444,Electric Stove Pro,Home & Living,kitchen-accessories,Tefal,SKU-00444,33.23,49.99,4.11,2025-04-30
+445,Fine Mesh Strainer XL,Home & Living,kitchen-accessories,Hamilton,SKU-00445,6.16,9.99,3.04,2025-04-30
+446,Fork Standard,Home & Living,kitchen-accessories,Tefal,SKU-00446,2.24,3.99,3.11,2025-04-30
+447,Glass Pro,Home & Living,kitchen-accessories,Hamilton,SKU-00447,3.53,4.99,4.02,2025-04-30
+448,Grater Black XL,Home & Living,kitchen-accessories,KitchenAid,SKU-00448,6.1,10.99,3.21,2025-04-30
+449,Hand Blender Plus,Home & Living,kitchen-accessories,Tefal,SKU-00449,22.25,34.99,3.86,2025-04-30
+450,Ice Cube Tray Pro,Home & Living,kitchen-accessories,Tefal,SKU-00450,3.95,5.99,4.71,2025-04-30
+451,Kitchen Sieve Pro,Home & Living,kitchen-accessories,KitchenAid,SKU-00451,5.29,7.99,3.09,2025-04-30
+452,Knife Standard,Home & Living,kitchen-accessories,KitchenAid,SKU-00452,9.98,14.99,3.26,2025-04-30
+453,Lunch Box Premium,Home & Living,kitchen-accessories,Prestige,SKU-00453,8.86,12.99,4.93,2025-04-30
+454,Microwave Oven Standard,Home & Living,kitchen-accessories,Prestige,SKU-00454,66.32,89.99,4.82,2025-04-30
+455,Mug Tree Stand Plus,Home & Living,kitchen-accessories,KitchenAid,SKU-00455,10.04,15.99,2.64,2025-04-30
+456,Pan XL,Home & Living,kitchen-accessories,KitchenAid,SKU-00456,14.95,24.99,2.79,2025-04-30
+457,Plate Standard,Home & Living,kitchen-accessories,Cuisinart,SKU-00457,2.32,3.99,3.65,2025-04-30
+458,Red Tongs XL,Home & Living,kitchen-accessories,Tefal,SKU-00458,4.37,6.99,4.42,2025-04-30
+459,Silver Pot With Glass Cap XL,Home & Living,kitchen-accessories,Prestige,SKU-00459,24.78,39.99,3.22,2025-04-30
+460,Slotted Turner Pro,Home & Living,kitchen-accessories,Prestige,SKU-00460,5.17,8.99,3.4,2025-04-30
+461,Spice Rack Standard,Home & Living,kitchen-accessories,Tefal,SKU-00461,11.62,19.99,4.87,2025-04-30
+462,Spoon Pro,Home & Living,kitchen-accessories,Cuisinart,SKU-00462,2.85,4.99,4.03,2025-04-30
+463,Tray Premium,Home & Living,kitchen-accessories,Tefal,SKU-00463,9.38,16.99,4.62,2025-04-30
+464,Wooden Rolling Pin Pro,Home & Living,kitchen-accessories,KitchenAid,SKU-00464,7.8,11.99,2.92,2025-04-30
+465,Yellow Peeler Standard,Home & Living,kitchen-accessories,Prestige,SKU-00465,3.89,5.99,4.24,2025-04-30
+466,Apple MacBook Pro 14 Inch Space Grey XL,Electronics,laptops,Apple,SKU-00466,1362.47,1999.99,3.65,2025-04-30
+467,Asus Zenbook Pro Dual Screen Laptop Premium,Electronics,laptops,Asus,SKU-00467,1075.98,1799.99,3.95,2025-04-30
+468,Huawei Matebook X Pro XL,Electronics,laptops,Huawei,SKU-00468,793.33,1399.99,4.98,2025-04-30
+469,Lenovo Yoga 920 Standard,Electronics,laptops,Lenovo,SKU-00469,631.74,1099.99,2.86,2025-04-30
+470,New DELL XPS 13 9300 Laptop Premium,Electronics,laptops,Dell,SKU-00470,825.53,1499.99,2.67,2025-04-30
+471,Blue & Black Check Shirt Plus,Fashion,mens-shirts,Fashion Trends,SKU-00471,21.13,29.99,3.64,2025-04-30
+472,Gigabyte Aorus Men Tshirt Pro,Fashion,mens-shirts,Gigabyte,SKU-00472,14.73,24.99,3.18,2025-04-30
+473,Man Plaid Shirt Premium,Fashion,mens-shirts,Classic Wear,SKU-00473,23.45,34.99,3.46,2025-04-30
+474,Man Short Sleeve Shirt Standard,Fashion,mens-shirts,Casual Comfort,SKU-00474,14.1,19.99,2.9,2025-04-30
+475,Men Check Shirt XL,Fashion,mens-shirts,Urban Chic,SKU-00475,18.88,27.99,2.72,2025-04-30
+476,Nike Air Jordan 1 Red And Black Pro,Fashion,mens-shoes,Nike,SKU-00476,97.89,149.99,4.77,2025-04-30
+477,Nike Baseball Cleats XL,Fashion,mens-shoes,Nike,SKU-00477,59.33,79.99,3.88,2025-04-30
+478,Puma Future Rider Trainers Pro,Fashion,mens-shoes,Puma,SKU-00478,64.74,89.99,4.9,2025-04-30
+479,Sports Sneakers Off White & Red XL,Fashion,mens-shoes,Off White,SKU-00479,78.34,119.99,4.77,2025-04-30
+480,Sports Sneakers Off White Red Plus,Fashion,mens-shoes,Off White,SKU-00480,79.54,109.99,4.69,2025-04-30
+481,Brown Leather Belt Watch Plus,Fashion,mens-watches,Fashion Timepieces,SKU-00481,62.99,89.99,4.19,2025-04-30
+482,Longines Master Collection Premium,Fashion,mens-watches,Longines,SKU-00482,919.02,1499.99,3.87,2025-04-30
+483,Rolex Cellini Date Black Dial Premium,Fashion,mens-watches,Rolex,SKU-00483,5949.47,8999.99,4.97,2025-04-30
+484,Rolex Cellini Moonphase Standard,Fashion,mens-watches,Rolex,SKU-00484,9018.66,12999.99,2.58,2025-04-30
+485,Rolex Datejust Plus,Fashion,mens-watches,Rolex,SKU-00485,6286.66,10999.99,3.66,2025-04-30
+486,Rolex Submariner Watch Plus,Fashion,mens-watches,Rolex,SKU-00486,9791.29,13999.99,2.69,2025-04-30
+487,Amazon Echo Plus Plus,Electronics,mobile-accessories,Amazon,SKU-00487,66.32,99.99,4.99,2025-04-30
+488,Apple Airpods Pro,Electronics,mobile-accessories,Apple,SKU-00488,73.69,129.99,4.15,2025-04-30
+489,Apple AirPods Max Silver Premium,Electronics,mobile-accessories,Apple,SKU-00489,327.85,549.99,3.47,2025-04-30
+490,Apple Airpower Wireless Charger Standard,Electronics,mobile-accessories,Apple,SKU-00490,58.77,79.99,3.68,2025-04-30
+491,Apple HomePod Mini Cosmic Grey Plus,Electronics,mobile-accessories,Apple,SKU-00491,60.65,99.99,4.62,2025-04-30
+492,Apple iPhone Charger Premium,Electronics,mobile-accessories,Apple,SKU-00492,12.74,19.99,4.15,2025-04-30
+493,Apple MagSafe Battery Pack Plus,Electronics,mobile-accessories,Apple,SKU-00493,63.93,99.99,3.62,2025-04-30
+494,Apple Watch Series 4 Gold XL,Electronics,mobile-accessories,Apple,SKU-00494,245.33,349.99,2.74,2025-04-30
+495,Beats Flex Wireless Earphones XL,Electronics,mobile-accessories,Beats,SKU-00495,34.68,49.99,4.24,2025-04-30
+496,iPhone 12 Silicone Case with MagSafe Plum Premium,Electronics,mobile-accessories,Apple,SKU-00496,17.73,29.99,3.62,2025-04-30
+497,Monopod Plus,Electronics,mobile-accessories,TechGear,SKU-00497,12.0,19.99,4.43,2025-04-30
+498,Selfie Lamp with iPhone Pro,Electronics,mobile-accessories,GadgetMaster,SKU-00498,10.71,14.99,3.55,2025-04-30
+499,Selfie Stick Monopod XL,Electronics,mobile-accessories,SnapTech,SKU-00499,9.21,12.99,3.88,2025-04-30
+500,TV Studio Camera Pedestal Plus,Electronics,mobile-accessories,ProVision,SKU-00500,283.31,499.99,2.78,2025-04-30

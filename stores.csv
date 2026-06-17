@@ -1,0 +1,76 @@
+store_id,store_name,city,state,region,manager_name,store_type,last_updated
+1,RetailMart Store 1,South Erica,Florida,South,Jasmin Mitchell,Outlet,2025-07-25
+2,RetailMart Store 2,New Shawnport,Ohio,Midwest,David Wallace,Outlet,2025-12-27
+3,RetailMart Store 3,East Travismouth,New York,Northeast,Patrick Thomas,Superstore,2026-02-22
+4,RetailMart Store 4,Johnshire,Washington,West,Cassandra Caldwell,Express,2025-11-20
+5,RetailMart Store 5,Stephenfurt,California,West,Megan Mcdaniel,Superstore,2025-08-03
+6,RetailMart Store 6,Deborahhaven,Texas,South,Gregory Salazar,Outlet,2025-08-24
+7,RetailMart Store 7,Melendezport,Georgia,South,Jennifer Flores,Superstore,2025-07-08
+8,RetailMart Store 8,Tiffanyshire,Michigan,Midwest,Julie Stein,Outlet,2026-03-18
+9,RetailMart Store 9,Watsonmouth,Pennsylvania,Northeast,Thomas Anderson,Superstore,2025-07-23
+10,RetailMart Store 10,Kathleenstad,California,West,Donald Burnett MD,Express,2025-10-12
+11,RetailMart Store 11,Leblancton,Ohio,Midwest,Kayla Wilson,Express,2025-10-19
+12,RetailMart Store 12,Stephanieville,Michigan,Midwest,Michele Walter,Outlet,2025-11-08
+13,RetailMart Store 13,East Jamiebury,Georgia,South,Kenneth Moore,Express,2026-01-30
+14,RetailMart Store 14,North Manuelborough,Ohio,Midwest,Carolyn Reyes,Superstore,2025-10-29
+15,RetailMart Store 15,Frenchbury,Georgia,South,Michael Kaiser,Outlet,2026-02-28
+16,RetailMart Store 16,Jacksonfort,Massachusetts,Northeast,Jacqueline Nguyen,Outlet,2026-05-03
+17,RetailMart Store 17,Port Kylefurt,California,West,Ronald Simmons,Express,2026-06-14
+18,RetailMart Store 18,Darrellfurt,Florida,South,Andre Mason,Express,2025-11-07
+19,RetailMart Store 19,Andersonshire,New York,Northeast,Paul Smith,Superstore,2025-10-18
+20,RetailMart Store 20,Griffinmouth,Florida,South,Janet Hernandez,Superstore,2025-10-28
+21,RetailMart Store 21,Davismouth,Michigan,Midwest,Karen Hawkins,Express,2025-10-29
+22,RetailMart Store 22,Watsonchester,Ohio,Midwest,Tracy Howard,Outlet,2026-05-31
+23,RetailMart Store 23,South Ericmouth,Ohio,Midwest,Theresa Hoover,Express,2025-07-10
+24,RetailMart Store 24,Michaelshire,Georgia,South,Blake Ortega,Superstore,2025-10-10
+25,RetailMart Store 25,South Amy,Ohio,Midwest,Kayla Jackson,Express,2025-09-04
+26,RetailMart Store 26,West Kimbury,Georgia,South,Vanessa Todd,Outlet,2025-09-24
+27,RetailMart Store 27,Lewiston,Florida,South,Michael Fernandez,Superstore,2026-02-26
+28,RetailMart Store 28,East Anthonyview,Washington,West,Ryan Thompson,Outlet,2026-04-20
+29,RetailMart Store 29,Aaronchester,Texas,South,Scott Turner,Express,2026-03-27
+30,RetailMart Store 30,Stephanieview,Oregon,West,Patrick Andrews,Express,2025-12-19
+31,RetailMart Store 31,North Destiny,Florida,South,Mary Montes,Express,2025-08-22
+32,RetailMart Store 32,Walkerbury,New York,Northeast,Joseph Gross,Outlet,2026-04-08
+33,RetailMart Store 33,Mckenziefurt,Illinois,Midwest,Deborah Cooper,Superstore,2025-06-22
+34,RetailMart Store 34,West Audrey,Michigan,Midwest,Mary Wood,Outlet,2025-07-28
+35,RetailMart Store 35,Martinezland,Washington,West,George Padilla,Outlet,2025-12-16
+36,RetailMart Store 36,Rogersview,Florida,South,Dustin Miller,Express,2026-03-10
+37,RetailMart Store 37,Anthonyside,New York,Northeast,Brandon Parker,Express,2025-07-18
+38,RetailMart Store 38,Port Johnland,Illinois,Midwest,Helen Cruz,Express,2025-10-23
+39,RetailMart Store 39,North Richard,Pennsylvania,Northeast,Brianna Vargas,Superstore,2025-10-03
+40,RetailMart Store 40,West Vanessa,Michigan,Midwest,Dana Sanchez,Express,2026-03-05
+41,RetailMart Store 41,Amberchester,Massachusetts,Northeast,Tiffany Peterson,Superstore,2025-09-10
+42,RetailMart Store 42,Williamchester,New York,Northeast,Brandon Jones,Outlet,2025-08-02
+43,RetailMart Store 43,Torresmouth,Washington,West,Barry Lambert,Express,2026-01-31
+44,RetailMart Store 44,Deannashire,Florida,South,Shannon Salazar,Superstore,2026-01-24
+45,RetailMart Store 45,West Cindyberg,Illinois,Midwest,Brandy Smith,Express,2025-08-17
+46,RetailMart Store 46,Jenniferstad,Ohio,Midwest,Nicholas Perez,Express,2025-10-25
+47,RetailMart Store 47,North Connorburgh,Oregon,West,Nichole Franklin,Superstore,2025-09-24
+48,RetailMart Store 48,Jenkinsfurt,New York,Northeast,Natasha Silva,Superstore,2026-01-04
+49,RetailMart Store 49,Lake Kennethborough,Texas,South,Rachel Hansen,Superstore,2025-08-29
+50,RetailMart Store 50,Brownstad,Texas,South,Andrew Munoz,Express,2025-09-24
+51,RetailMart Store 51,East Debbieton,Massachusetts,Northeast,Cindy Mosley,Outlet,2026-05-28
+52,RetailMart Store 52,Ayersfort,Washington,West,Carolyn Jackson,Express,2026-02-07
+53,RetailMart Store 53,Clarkport,Illinois,Midwest,Trevor Beasley,Express,2025-10-03
+54,RetailMart Store 54,Jamesmouth,Oregon,West,Nicholas Gibson,Outlet,2025-10-13
+55,RetailMart Store 55,Jamesborough,Oregon,West,Jennifer Griffin,Superstore,2025-09-03
+56,RetailMart Store 56,West Angie,Oregon,West,Cynthia Wells,Express,2026-02-11
+57,RetailMart Store 57,Lake Anthonychester,Massachusetts,Northeast,Isabel Petersen,Outlet,2026-04-29
+58,RetailMart Store 58,New Susanland,Florida,South,Christopher Williams,Express,2025-09-18
+59,RetailMart Store 59,Susanberg,California,West,Gary Mora,Express,2025-10-26
+60,RetailMart Store 60,Sheenafort,Oregon,West,William Sanders,Express,2025-11-14
+61,RetailMart Store 61,Melissashire,California,West,Sarah Mcintyre,Superstore,2025-08-05
+62,RetailMart Store 62,Port Shellychester,Pennsylvania,Northeast,David Haynes,Express,2026-03-09
+63,RetailMart Store 63,Waltonland,Georgia,South,Allison Torres,Express,2026-01-31
+64,RetailMart Store 64,West Karenmouth,Pennsylvania,Northeast,Steven Rivera,Superstore,2026-04-16
+65,RetailMart Store 65,South Robert,Washington,West,Melissa Hancock,Express,2025-08-23
+66,RetailMart Store 66,Martinmouth,Massachusetts,Northeast,Ryan Wong,Superstore,2026-03-23
+67,RetailMart Store 67,Darinmouth,Pennsylvania,Northeast,Jeffrey Wong,Superstore,2025-09-25
+68,RetailMart Store 68,East Johnny,New York,Northeast,Brandy Owen,Superstore,2026-02-09
+69,RetailMart Store 69,Mayfort,Georgia,South,Andrea Hubbard DVM,Superstore,2025-06-29
+70,RetailMart Store 70,Port Samuelfurt,Oregon,West,Paige Andrews,Express,2026-06-01
+71,RetailMart Store 71,Lake Samanthafurt,Oregon,West,Luke Lowe,Express,2025-07-23
+72,RetailMart Store 72,North Robert,Georgia,South,Darrell Serrano,Outlet,2025-10-06
+73,RetailMart Store 73,Mcbrideshire,New York,Northeast,Jamie Murphy,Outlet,2026-02-11
+74,RetailMart Store 74,Kevintown,Florida,South,Bianca Garcia,Express,2025-11-08
+75,RetailMart Store 75,Woodburgh,Massachusetts,Northeast,Wendy Harper,Superstore,2025-07-07

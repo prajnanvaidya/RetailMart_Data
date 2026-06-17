@@ -1,0 +1,101 @@
+supplier_id,supplier_name,contact_person,phone,email,city,country,supplier_rating,last_updated
+1,Brown-Cummings,John Andersen,925.667.2459,mooremonica@hood-skinner.com,Lake Jaimetown,USA,4.0,2025-09-06
+2,Schmidt PLC,Christopher Williams,865-276-4849,qwilliams@gonzalez-steele.net,Huffmanville,USA,4.4,2026-05-18
+3,Watkins PLC,Patrick Ward,683.388.6624x163,middletonchristine@jones.com,North Carlosfurt,USA,3.9,2025-06-27
+4,"Mclaughlin, Ortiz and Gill",Joshua Pittman,493-535-4940x0030,rdavis@turner.net,Hernandezview,USA,3.3,2026-05-04
+5,Hendricks LLC,Dustin Clark,359-968-7641,michaelboyd@anderson.com,South Erin,USA,3.4,2025-12-02
+6,Schneider-Keith,Samuel Sullivan,714-321-6098x54869,vrice@bush.net,Adamland,USA,4.2,2025-07-29
+7,Cooke Group,Kelly Morgan,595.815.1726x5288,davismatthew@webb.com,North Erikamouth,USA,4.9,2026-01-03
+8,Gardner-Carter,Joanne Fletcher,(516)540-5316x33729,vincentrodriguez@howell-paul.net,South Craighaven,USA,4.4,2025-12-29
+9,Watts Ltd,Alejandra Mills,(681)415-4909x992,josephmooney@ramos-cardenas.com,Glovershire,USA,4.8,2026-03-21
+10,Morgan Ltd,Cheyenne Best,549-282-3839x5511,matthew85@henry-cole.com,South Stephenberg,USA,3.7,2026-04-03
+11,Mendoza-Lang,Frank Walker,214.353.1289x165,gjones@green.com,New Williambury,USA,3.4,2026-02-11
+12,Lopez LLC,Nicholas Hernandez,(244)351-3567x7640,xstrickland@olson.com,South Ian,USA,4.9,2026-01-14
+13,Vasquez Ltd,Aaron Williams,(641)357-8754,richard74@hill-thomas.org,South Tina,USA,3.6,2025-12-07
+14,Jones Group,Lauren Clark,374.601.5315x206,tammy07@torres-knight.com,Latashaland,USA,3.1,2026-04-19
+15,Perez LLC,Rebecca Woods,(827)718-1501x952,jamesrobbins@castaneda-hinton.org,North Kylestad,USA,3.7,2026-02-28
+16,Turner-Villegas,Richard Williamson,278-835-8900x679,johnwells@spence.org,North Charlestown,USA,4.8,2025-06-22
+17,Terrell Inc,Heather Santos,+1-536-442-8747x1487,frederick66@miller.com,Brennanburgh,USA,4.7,2025-08-15
+18,"Waller, Harrison and Ramos",Mr. Edward Manning,+1-851-900-8931x648,stacie32@mitchell.info,North Joshuaview,USA,4.2,2025-11-29
+19,Gilmore-Ford,Sarah Morales,8734080450,qmorris@richards-howard.com,Port Benjamin,USA,3.4,2026-06-15
+20,Wallace-Smith,Robin Brown,(516)670-7620,michaelmoore@gonzales.info,Lake Mitchellfurt,USA,4.6,2026-04-13
+21,"Jackson, Love and Kent",Allison Wilson,596-318-3393x0616,nicholas50@boone.com,East Judy,USA,3.1,2025-12-07
+22,"Thomas, Roberts and Matthews",Patrick Stewart,337.257.1125,laurabrown@eaton.com,Lake Patriciaton,USA,4.5,2026-06-05
+23,Mcdonald PLC,Robin Simmons,8342307273,jacksontheresa@brown.com,East Sydneyport,USA,3.5,2025-12-20
+24,Bradley and Sons,Susan Bowen,+1-504-454-8473x9278,malonedebra@zimmerman.com,Fischerchester,USA,4.0,2025-11-19
+25,"Moore, Hoover and Horn",John Mathews,775-230-4734,amandahardy@nicholson-smith.com,Smithmouth,USA,3.7,2026-05-06
+26,Chen-Jennings,Rebecca Davis,001-599-607-4751x508,torressavannah@faulkner-dyer.org,Joshuafort,USA,3.4,2026-02-17
+27,"Bell, Ramirez and Schneider",James Hansen,822-402-8874x586,ashleybrock@west.com,Lake Jeffrey,USA,3.9,2025-07-18
+28,Wells-Black,Laurie Johnson,6478105918,travisproctor@boyd-gamble.com,Paulamouth,USA,3.2,2025-08-23
+29,Caldwell-Calderon,Pamela Ward,(393)765-5794x3731,judypetersen@jones.biz,South Kellistad,USA,3.5,2025-08-05
+30,"Rasmussen, Williams and Jones",Jasmine Stafford,001-581-334-4804x143,caseyjoseph@morgan.biz,North Kyliehaven,USA,3.4,2025-11-19
+31,Williams-Smith,Ashley Daniels,001-363-999-7808x612,brianlopez@mann.biz,Tranberg,USA,3.5,2025-10-18
+32,Martinez-Prince,Linda Lawrence,211-833-6266,garciajohn@schmidt-marshall.org,South Destinybury,USA,4.4,2026-04-23
+33,Hopkins and Sons,Dr. Gina Miller,001-714-383-8355x3733,dominique26@jimenez.net,Lake Ashleybury,USA,4.0,2025-07-13
+34,Mason Group,Jesse Dougherty,001-866-233-7167x637,samuel65@lee.com,Phamview,USA,4.2,2025-11-22
+35,Walter Inc,Mario Gregory,855-515-9249x3167,plopez@gallagher.com,New Sarahside,USA,3.2,2026-01-12
+36,Moreno-Thomas,Ms. Mary West,(226)801-5760x16386,erinklein@henderson.com,Port Guyville,USA,3.9,2025-12-15
+37,"Gutierrez, Vazquez and Holder",Michael Fry,298-210-9167x676,christine99@rivas.com,Lake Brent,USA,3.6,2025-10-14
+38,"Peterson, Johnson and Brooks",Kevin Stewart,+1-463-842-9952x22894,alexanderberger@rodriguez.info,Danielleside,USA,4.1,2025-10-06
+39,Avila Group,George Mullen,+1-290-983-5294x0032,erinlong@diaz-burgess.biz,Nealland,USA,4.0,2025-11-20
+40,"Chavez, Johnson and Stokes",Laura Davenport,(725)407-8830,rick75@glover.com,Cowanville,USA,3.2,2025-10-08
+41,Rice PLC,William Wells,001-308-600-9337x300,paynepatrick@vaughn.net,Port Brandon,USA,4.9,2025-12-09
+42,Gonzalez Ltd,Hannah Taylor,532-386-0145x2046,kariwarner@davis-wells.com,New Melissamouth,USA,4.8,2025-09-11
+43,Fitzgerald Inc,Jason Campbell,001-323-774-1533,hannahscott@baker.com,Cabreramouth,USA,3.9,2026-02-17
+44,Chandler PLC,Amber Mason,+1-990-318-8916x88437,jhernandez@anthony-wilson.info,Stoneborough,USA,3.8,2026-02-10
+45,Lopez-Brown,Robert Obrien,410-565-1175x144,theresamcmahon@gamble.com,South Heidimouth,USA,5.0,2026-01-03
+46,"White, Roth and Lynch",Susan Logan,(238)785-1094x9047,april59@simpson-lewis.net,Jasmineton,USA,4.6,2026-01-19
+47,Burgess-Ramos,Debra Jones,(723)356-5608,rebecca03@webb.com,Cherryburgh,USA,3.9,2025-11-15
+48,Barnes and Sons,Benjamin Turner,(815)550-8774,gomezchristian@ali-davis.info,West Stephaniebury,USA,3.0,2026-03-14
+49,Bond-Marquez,Johnny Williams,(947)228-7110x80998,samuel19@salazar.info,Michaelborough,USA,3.4,2025-09-03
+50,Smith-Ponce,Kylie Wells,(532)559-2320,garciasandra@ramirez.com,Taylorborough,USA,3.7,2025-10-06
+51,Kline-Brown,Mrs. Amy Johnson,+1-585-324-9355,rangeltracy@jacobson.info,South Craig,USA,3.7,2025-10-02
+52,Wells-Robinson,Samuel Davidson,(432)486-5444x01856,wardrichard@short-williamson.com,Pattersonberg,USA,3.6,2026-04-04
+53,"Scott, Ramsey and Castillo",Brandon Ortiz,631.278.0146,jthompson@olson-wright.com,West Glen,USA,3.6,2025-07-19
+54,"Lutz, Richardson and Montoya",Tina Shannon,+1-860-423-2788x42974,mnorris@peters.com,South Traci,USA,4.1,2026-05-23
+55,"Davis, Burton and Vasquez",Karen Collins,001-602-347-0930x32155,wacevedo@smith.com,Lake Melanie,USA,3.1,2025-12-21
+56,Johnson-Morris,Elizabeth Archer,(987)689-7203,timothygomez@ross-young.com,East Emmafort,USA,4.3,2025-12-26
+57,Torres Inc,Jamie Ayers,733-709-6656,oweber@morgan.org,Atkinsmouth,USA,3.6,2025-10-06
+58,"Ortiz, Cannon and Moore",Jose Jones,(911)338-7166x943,thomas21@johnson.com,Hawkinsville,USA,3.8,2025-08-03
+59,Perez-Roman,Eric Dawson,3036969796,jonessonya@hall.com,Hayeschester,USA,3.6,2026-01-08
+60,"Cohen, Harvey and Fisher",Joseph Brown,+1-252-475-1087x73108,matthew53@simmons-kelly.com,New Jeremyberg,USA,3.9,2026-01-25
+61,Lowery Ltd,Joanna Small,(880)275-6064x81568,rwilliams@woods-martin.com,West Sethfort,USA,4.1,2026-01-31
+62,Fisher-Patel,Mary Davis,001-876-518-4810,johnsonlarry@fletcher.com,New Danielle,USA,4.4,2026-06-12
+63,Jackson-Calderon,Michael Thompson,(586)271-3200x2242,lambgrant@guerrero-potts.com,East Andrew,USA,4.0,2025-08-23
+64,Collins Ltd,Robert Dudley,962-713-0671x363,alex56@george.biz,Cookeshire,USA,4.4,2025-09-13
+65,Holmes-Gonzalez,Lance Rocha,2412478786,anthonybarber@joseph-mccarthy.biz,Marcustown,USA,3.6,2026-04-20
+66,Shaw and Sons,Randy Moore,001-293-395-9196x33387,abigailramirez@brown.com,Christopherfurt,USA,3.5,2026-06-11
+67,Gibson Inc,Rebecca Summers,690-808-3946,harrislatoya@gamble.com,West Michaelborough,USA,4.5,2026-06-06
+68,Rocha Group,Susan Wallace,(678)894-9008x91168,stephen76@rodgers.org,West William,USA,4.8,2025-10-19
+69,Gallagher-Jones,Margaret Norris,(837)681-0402,johnlambert@wang.com,East Tylerborough,USA,3.7,2025-07-25
+70,"Jefferson, Johnson and Bernard",Christopher Hall III,(816)629-7242x5179,woodsjacob@hansen-coleman.net,New Kristinshire,USA,3.4,2026-04-18
+71,"Washington, Johnson and Johnson",Bradley Rice,761-552-9961x44887,cyork@harding-cunningham.com,Michelleville,USA,4.3,2026-01-11
+72,Vaughn and Sons,Jenna Morrison,(233)695-7230x71894,freemanashley@mccormick-hernandez.net,Brownmouth,USA,3.5,2025-06-16
+73,George Group,Debra Osborne,747-281-5878x87738,gregorywilliams@mccoy.com,West Emily,USA,3.1,2026-01-20
+74,"Garcia, Rodriguez and Wheeler",Karen Watson,395.799.6286x220,davispatricia@clark.com,New Dalechester,USA,3.2,2026-03-01
+75,Hernandez-Gonzalez,Elizabeth Thomas,(305)811-0576,qkirk@kelly-graham.info,Port Ryan,USA,3.1,2026-05-13
+76,Hicks LLC,Robert Madden,221.701.4285x4411,warrenregina@white.com,Michaelborough,USA,3.1,2025-08-02
+77,"Martinez, Snow and Perez",Thomas Haynes,(890)307-4743,jacksonbrenda@benton.info,New Emilyfort,USA,4.1,2026-01-25
+78,Harper-Gillespie,Bonnie Johnson,(570)285-8496x2997,smallbarry@davidson.com,Jonathanton,USA,4.8,2025-11-22
+79,"Griffin, Fisher and Gutierrez",Vanessa Ayala,368.780.4567x874,matagary@jordan-johnson.biz,Brucehaven,USA,4.7,2025-08-16
+80,"Morton, Vasquez and Leon",Jade Cruz,8918127743,ogiles@morales.info,West Kevinshire,USA,4.5,2026-01-30
+81,Bond-Morales,Sandy Dunn,+1-750-262-5074x63168,shannon09@lane-hall.org,East Paige,USA,4.1,2025-08-18
+82,Shields-Flores,Matthew Davis,001-536-785-6035x3957,mary87@hill.com,West Phillip,USA,4.7,2026-04-12
+83,Weber-Oliver,Richard Merritt,417-476-3897,xcampbell@flores.org,Lake Julia,USA,3.3,2026-03-19
+84,Williams PLC,Scott Cooper,+1-785-481-7324x893,kristenhorn@adams-lee.com,Mitchellbury,USA,3.7,2025-07-22
+85,"Davis, Lam and Lee",Russell Bowers,(784)571-6693,hoffmanjesse@schultz.biz,West Shawn,USA,4.0,2026-05-26
+86,Jenkins and Sons,Robert Patterson,793.556.9038x471,nelsonjacqueline@espinoza.com,North Jasonberg,USA,3.4,2026-02-25
+87,"Kemp, Miller and Martin",James Rodriguez,426-300-8256,gsilva@wright.com,Lake Joe,USA,4.1,2025-07-03
+88,Mcdonald-Kaiser,Ashley Herrera,625-244-1542x665,ellisonpatty@richards.biz,North Debrashire,USA,3.0,2025-12-03
+89,Smith-Cook,Curtis Cummings,001-415-478-5913x7226,richardmorris@gray.com,Lake Amandaport,USA,3.3,2026-06-14
+90,Moon-Peters,Brittany Rose,512.220.7528,cjensen@fowler-carter.com,Alyssaburgh,USA,4.5,2026-04-07
+91,Davis-Lee,Ronald Johnston,933.394.1420,lindseylyons@cortez-knight.com,New Annahaven,USA,4.8,2025-07-03
+92,"Aguilar, Phillips and Barrett",Jessica Irwin,919-315-9960,patrick91@miller.info,West Denise,USA,4.3,2025-09-20
+93,Baird PLC,Danielle Davis,(350)335-1485,amberhampton@fernandez-hall.com,Jimport,USA,4.2,2026-02-08
+94,Zimmerman Ltd,Amy Mcmahon,481.706.9135,codyclark@ross.com,Seanbury,USA,3.4,2025-12-19
+95,"Owens, Townsend and Curtis",Grace Dunlap,229.663.7334x414,crodgers@roth.com,East Christian,USA,3.1,2025-09-14
+96,Cook Inc,April Holloway,938.442.4895x358,garciadiana@adams.com,Ericview,USA,3.7,2025-06-27
+97,Booth Inc,Debra Jimenez,(744)797-5081x54251,jeffreymartinez@powers-allen.com,Carlosville,USA,4.2,2026-01-16
+98,"Morrison, Beltran and Pena",James Dunn,+1-902-781-8140x9865,simonvictoria@porter.com,Port Monique,USA,4.3,2025-12-17
+99,Warner-King,Elizabeth Ellis,479.582.0080x157,ericgonzalez@nguyen.org,Andrewbury,USA,3.9,2025-07-22
+100,"Clark, Collier and Hughes",James Davis,210-411-9338x7621,coxmark@prince-gates.com,South Parkerfurt,USA,4.6,2026-05-01
